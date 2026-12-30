@@ -1,0 +1,15 @@
+smart-parking-system/
+├── README.md                  # 專案說明、資料結構比較、期中差異與操作步驟
+├── requirements.txt           # 依賴套件清單（純標準庫可留空或註解；若加 OCR 再補上）
+├── .gitignore                 # 忽略 __pycache__、.venv、暫存檔等
+├── src/
+│   ├── __init__.py
+│   ├── parking_system.py      # 核心類別：Vehicle、SmartParkingLot（dict + heapq + list）
+│   └── cli.py                 # 終端機互動選單（含模擬經過 N 分鐘，方便錄 Demo）
+├── tests/
+│   └── test_parking.py        # 測試案例：重複入場、不在場出場、車位回收、計費進位
+├── docs/
+│   ├── flowchart_scan.jpg     # 紙筆手繪流程圖掃描／照片（若選流程圖繳交）
+│   └── design_notes.md        # 製作理念草稿（介面與功能設計理由）
+└── assets/
+    └── demo_screenshots/      # Demo 截圖（入場、阻擋重複、出場結算）
